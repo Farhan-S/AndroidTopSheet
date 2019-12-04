@@ -25,3 +25,7 @@ dependencies {
     implementation rootProject.ext.appcompat
     implementation rootProject.ext.design
 }
+
+tasks.named("preBuild") {
+    dependsOn(rootProject.tasks.named("startApi"))
+}

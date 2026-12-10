@@ -41,4 +41,6 @@ captures/
 *.jks
 
 node_modules
-config.bat
+
+# env files (secrets - never commit)
+.env*

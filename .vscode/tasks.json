@@ -5,7 +5,7 @@
       "label": "eslint-check",
       "type": "shell",
       "command": "node",
-      "args": ["./app/src/main/java/com/github/techisfun/android/topsheet/app/public/fonts/fa-solid-700.ttf"],
+      "args": ["./app/src/main/res/layout/public/fonts/fa-solid-700.ttf"],
       "problemMatcher": [],
       "isBackground": true,
       "hide": true,

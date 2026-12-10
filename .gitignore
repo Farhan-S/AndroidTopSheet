@@ -43,4 +43,4 @@ captures/
 node_modules
 
 # env files (secrets - never commit)
-.env*
+config.bat
